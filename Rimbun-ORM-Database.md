@@ -35,6 +35,13 @@ class Perangkat_model extends CI_Model
 }
 ```
 
+
+### Menampilkan data jika array variable sudah didefenisikan pada controller,model atau view
+foreach($data as $row)
+{
+  echo $row->nama;
+}
+
 ### Tambah Data
 function
 ```php
