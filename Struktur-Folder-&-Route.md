@@ -40,6 +40,6 @@ app
 ----- Homepage.php<br/>
 url base_url/home/utama/homepage
 
-Untuk menjadikan homepage halaman pertama sekali diakses, ubah route pada folder application/config/routes.php
-$route['default_controller'] = 'home/homepage'; atau
+Untuk menjadikan homepage halaman pertama sekali diakses, ubah route pada folder application/config/routes.php<br/>
+$route['default_controller'] = 'home/homepage'; atau<br/>
 $route['default_controller'] = 'home/utama/homepage';
