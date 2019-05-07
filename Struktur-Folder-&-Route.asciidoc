@@ -1,5 +1,7 @@
 Karena Rimbun Codeigniter Starter menggunakan library HMVC, maka semua aplikasi yang anda buat ada pada folder **app**
 
+Struktur Folder
+---
 app
 - config
 -- views
