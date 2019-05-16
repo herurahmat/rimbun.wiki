@@ -1,3 +1,6 @@
+![](https://github.com/herurahmat/rimbun/blob/master/screenshot/datepicker_helper.png)
+
+
 Pertama tambahkan CDN Jquery UI
 ```php
 <?php
